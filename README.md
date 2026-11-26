@@ -16,5 +16,5 @@ After successful initialization, pass the bus pointer and chip-select descriptor
 
 Build each example as a separate program. Each file includes its own IC commands and minimal driver logic.
 
-- [LS7366R mode registers](examples/ls7366r_MSP432SPI.cpp) — Configures the quadrature counter and reads back `MDR0_readback` (`0x03`) and `MDR1_readback` (`0x02`) in the debugger. Supply a 3 MHz clock to `FCKI`.
-- [MPL115A1 raw pressure ADC](examples/mpl115a1_MSP432SPI.cpp) — Starts a conversion and updates `P_ADC` about once per second. Keep `SHDN` high.
+- [LS7366R mode registers](examples/ls7366r_MSP432.cpp) — Configures the quadrature counter and reads back `MDR0_readback` (`0x03`) and `MDR1_readback` (`0x02`) in the debugger. Supply a 3 MHz clock to `FCKI`.
+- [MPL115A1 raw pressure ADC](examples/mpl115a1_MSP432.cpp) — Starts a conversion and updates `P_ADC` about once per second. Keep `SHDN` high.
